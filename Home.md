@@ -4,4 +4,6 @@ The ``<NAME>`` you use in multer's upload.single(<NAME>) function must be the sa
 `<input type="file" name="<NAME>"`
  Same for `upload.array(<Name>)`.
 
+Multiple file fields:
+
 `upload.fields([{ name: 'fileField1', maxCount: 1 }, { name: 'fileField2', maxCount: 8 }])`
